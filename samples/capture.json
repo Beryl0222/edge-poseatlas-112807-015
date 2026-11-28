@@ -1,0 +1,68 @@
+{
+  "allowed": {
+    "both": [
+      [
+        1,
+        0,
+        0,
+        -0.1
+      ],
+      [
+        -1,
+        0,
+        0,
+        -0.1
+      ]
+    ],
+    "positive": [
+      [
+        1,
+        0,
+        0,
+        0.55
+      ]
+    ]
+  },
+  "k_valid": 1e-05,
+  "cut_zone": 0.001,
+  "observation_chunk": 2,
+  "events": [
+    [
+      "observe",
+      0,
+      2
+    ],
+    [
+      "observe",
+      2,
+      4
+    ],
+    [
+      "project",
+      "both"
+    ],
+    [
+      "grasp",
+      "both"
+    ],
+    [
+      "restrict",
+      "positive"
+    ],
+    [
+      "grasp",
+      "positive"
+    ],
+    [
+      "pullback",
+      "both"
+    ]
+  ],
+  "tensors": [
+    "pose",
+    "contacts",
+    "conf",
+    "symmetric",
+    "cotangent"
+  ]
+}
